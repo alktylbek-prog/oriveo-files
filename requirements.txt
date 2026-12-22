@@ -1,0 +1,8 @@
+mcp[cli]
+fastapi
+uvicorn
+python-docx
+openpyxl
+fpdf2
+Pillow
+matplotlib
